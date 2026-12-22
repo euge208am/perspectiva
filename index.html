@@ -270,6 +270,9 @@ footer .wrap>div{border-top:1.5px solid var(--k);padding-top:24px;display:flex;j
 .forma small{font-size:14px}
 .estado:empty{display:none}
 @media(max-width:900px){.formas,.us{grid-template-columns:1fr}.order .pin{padding:96px 16px 100px}}
+.rubro{font-size:clamp(17px,2.2vw,30px);font-weight:500;color:var(--l);margin-top:2px;opacity:0;transition:opacity .6s 1.3s}
+.hero:not([data-e=ruido]) .rubro{opacity:1}
+.what .call{margin-top:36px}
 .sin-t *{transition:none!important}
 @media(prefers-reduced-motion:reduce){
  *{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
@@ -294,7 +297,7 @@ footer .wrap>div{border-top:1.5px solid var(--k);padding-top:24px;display:flex;j
 
 <main>
 <div class="hero" id="inicio" data-e="ruido">
-  <h1 class="sr">La conversación digital nunca se detiene. Te ayudamos a encontrar tu lugar en ella.</h1>
+  <h1 class="sr">La conversación política nunca se detiene. Te ayudamos a encontrar tu lugar en ella.</h1>
   <div class="capa ruido" aria-hidden="true"></div>
   <div class="capa nudo" aria-hidden="true">
     <svg viewBox="-440 -320 880 640">
@@ -311,15 +314,16 @@ footer .wrap>div{border-top:1.5px solid var(--k);padding-top:24px;display:flex;j
       </g>
     </svg>
     <div class="nombre"><span>perspectiva</span></div>
+    <p class="rubro">comunicación política</p>
   </div>
   <div class="capa escena e1" aria-hidden="true">
     <div class="cuna"></div>
-    <div class="panel"><p class="frase"><span class="ln"><span style="--d:0.35s">La <br class="m">conversación</span></span><span class="ln"><span style="--d:0.46s">digital nunca</span></span><span class="ln"><span style="--d:0.57s">se detiene.</span></span></p></div>
+    <div class="panel"><p class="frase"><span class="ln"><span style="--d:0.35s">La <br class="m">conversación</span></span><span class="ln"><span style="--d:0.46s">política nunca</span></span><span class="ln"><span style="--d:0.57s">se detiene.</span></span></p></div>
   </div>
   <div class="capa escena e2">
     <div class="cuna"></div>
     <div class="panel">
-      <p class="kicker">La conversación digital nunca se detiene.</p>
+      <p class="kicker">La conversación política nunca se detiene.</p>
       <p class="frase" aria-hidden="true"><span class="ln"><span style="--d:0.35s">Te ayudamos</span></span><span class="ln"><span style="--d:0.46s">a encontrar</span></span><span class="ln"><span style="--d:0.57s">tu lugar <br class="m">en ella.</span></span></p>
     </div>
   </div>
@@ -335,11 +339,11 @@ footer .wrap>div{border-top:1.5px solid var(--k);padding-top:24px;display:flex;j
 <section class="what" id="que">
   <div class="wrap">
     <h2 class="lead">Te ayudamos a definir qué tenés que decir y producimos lo que vas a publicar.</h2>
-    <p class="somos">Somos Eugenia y Belén. Pensamos con vos qué decir y editamos lo que grabás.</p>
+    <p class="somos">Somos Eugenia, socióloga, y Belén, politóloga. Trabajamos con candidaturas, gestiones, sindicatos y organizaciones.</p>
     <div class="cols">
       <article class="entra">
         <h3>Estrategia</h3>
-        <p>Para saber dónde estás parado y hacia dónde hablar.</p>
+        <p>Diagnóstico político: dónde estás parado y a quién hablarle.</p>
         <ul><li>Diagnóstico del escenario, los actores y tus redes</li><li>Mensajes centrales y tono</li><li>Identidad visual</li><li>Calendario de publicaciones</li></ul>
       </article>
       <article class="entra">
@@ -348,7 +352,6 @@ footer .wrap>div{border-top:1.5px solid var(--k);padding-top:24px;display:flex;j
         <ul><li>Guiones y guía de grabación</li><li>Videos verticales editados y subtitulados</li><li>Placas e historias</li><li>Texto de cada publicación</li></ul>
       </article>
     </div>
-    <p class="foot">Trabajamos con candidaturas, gestiones en funciones, sindicatos y organizaciones.</p>
     <p class="call"><a class="btn" href="#contacto">Charlemos 30 minutos</a></p>
   </div>
 </section>
